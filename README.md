@@ -83,8 +83,7 @@ This experience blends spatial 3D WebGL graphics, custom papercraft GLSL shaders
 - **LinkedIn**: [linkedin.com/in/narayan-rakhecha](https://linkedin.com/in/narayan-rakhecha)
 - **YouTube**: [@narayanrakhecha2376](https://youtube.com/@narayanrakhecha2376)
 - **Email**: [narayanrakhecha@gmail.com](mailto:narayanrakhecha@gmail.com)
-- **Phone**: [+91 89993 92326](tel:+918999392326)
-
+  
 ---
 
 ## License
